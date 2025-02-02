@@ -4,8 +4,6 @@ Recently, we have had a few reports of users seeing the following message:
 
 Here are some manual instructions to get the code running from GitHub:
 
-## Note that Google has updated the Google Apps Script IDE! Here are the instructions for the new editor (Legacy editor instructions below):
-
 1. Go to Google Drive
 2. Click "New" > "More" > "Connect more apps"
 
